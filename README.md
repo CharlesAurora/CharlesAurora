@@ -1,16 +1,14 @@
-## Hi there 👋
+# Yo, I'm CharlesAurora ⚡
 
-<!--
-**CharlesAurora/CharlesAurora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · German & Romanian
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Exploring type systems; Learning Swift and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+PHP, Rust, JavaScript & React, R, Rust & WebAssembly, JavaScript & Node.js, JavaScript.
+
+**What do you do outside of code?**
+Enjoys cycling and astronomy. Usually outside when the weather cooperates.
+
+_Thanks for stopping by!_
